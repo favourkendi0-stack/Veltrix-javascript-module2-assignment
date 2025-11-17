@@ -99,3 +99,6 @@ switch (fruit){
 
     
 }
+
+//This is impressive, 
+console.log("Kennedy Chukwu says your a Rockstar Coder")
