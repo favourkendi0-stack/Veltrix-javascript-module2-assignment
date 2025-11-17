@@ -7,18 +7,18 @@ console.log(colors);            //Displaying the colors
 console.log(colors[0]);        //Accessing the first color using indexing
 
 // The last Color
-console.log(colors[4]);
+console.log(colors[4]); //this code works, but not efficient. When the length of the the array increases or decreases, the code produces a wrong result.
 
 // The Array Length
 
 console.log(colors.length);
 
 //Add a new color to the end using push()
-console.log(colors.push("pink"));
+console.log(colors.push("pink")); //push before you print next time.
 console.log(colors);        //To check if the color has been added
 
 // Remove the first color using shift()  
-console.log(colors.shift("black"));
+console.log(colors.shift("black")); //remove from array before you print.
 console.log(colors);     //Check if the color has been removed
 
 //intermediate (Test)
@@ -75,5 +75,5 @@ for (let i = 0; i < arr.length; i++) {
 
 console.log(count2);  // Output: 3
 
-
+//Great work, rockstar coder
 
