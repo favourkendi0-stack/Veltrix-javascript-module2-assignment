@@ -12,7 +12,7 @@ console.log(name);           //Accessing the value of the variable
 console.log(name.length);    // finding the length of my name 
 console.log(name[0]);        //Accessing the first character of my name using indexing
 console.log(name[11]);       //Accessing the last character of my name using Indexing
-
+//Nice work, but your last solution in gettting the last index of the characters is correct but weak. If a character is added to the string of checked characters, your solution will fail. Check for an efficient solution
 
 // 2. Write a program to convert a string  to Uppercase  and Lowercase
 
@@ -44,7 +44,7 @@ let text = "javascript is awesome";
 
  // 3.Split the string into an array of words "Learn Javascript Step by Step"   //here you split them word by word
  let separate = "Learn Javascript Step by Step"
- let splitting = separate.split();
+ let splitting = separate.split(); //this doesn't split the string into words
  console.log(splitting);
 
  // 3. method 2
@@ -53,6 +53,6 @@ let text = "javascript is awesome";
  console.log(splitting);
 
 
- //
+ //nice work
 
 
