@@ -21,4 +21,4 @@ let score = 75;
 let grade = score >= 70 ? "Pass" : "Fail";
 console.log(grade);
 
-
+//Rocktar coder
