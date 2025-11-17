@@ -2,7 +2,8 @@
 
 //So in this program youll be checking the number using line 4 youll be changing the numbers saving and checking them in the console
 //Using if condition
-num = 0;
+// num = 0; // missing declaration
+const num = 0 // correction
 
 if (num>0){
     console.log("Your Number is a Positive Number");
@@ -12,12 +13,13 @@ if (num>0){
 }else{
     console.log("Your Number is a Zero");
 }
-
+console.log("Kennedy Chukwu(Veltrix instructor): Weldone Favour, you missed your declaration")
 //using switch and case method
 
 //you will be changing the value of number in line 20 to check if a number is positive ,negative or zero
 
-number = 0;
+// number = 0; //Missing declaration
+const number = 0; //correction
 switch(true){
     case (number>0):
     console.log("Your Number is a positive Number");
@@ -36,7 +38,8 @@ switch(true){
 // 2.Write a program that checks whether a user's age is 18 or older and prints "Access Granted" or "Access Denied"
 
 //You will check the age on line 39 ,you will be changing the values to check if your access is granted or denied
-age = 21;
+// age = 21; //missing ceclaration
+const age = 21; //correction
 
 if (age>=18){
     console.log("Access Granted");
@@ -55,7 +58,7 @@ F (below 50)
 
 */
 
-let score = 85;
+let score = 85; // missing declaration
 
 if (score >=80){
     console.log("You have scored an A plain");
@@ -123,3 +126,4 @@ if (hasUpperCase&& hasNumber&& hasMinLength&& password){
 
 // END OF SECTION 1
 
+console.log("Nice from Kennedy Chukwu")
